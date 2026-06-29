@@ -1,0 +1,6 @@
+{
+  "name": "Doble",
+  "description": "Una Progressive Web App (PWA) de finanzas personales con diseño mobile-first para gestionar presupuestos, metas y gastos diarios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

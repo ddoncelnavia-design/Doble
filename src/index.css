@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Montserrat', sans-serif;
+  --color-bg: #F5F5F0;
+  --color-surface: #FFFFFF;
+  --color-ink: #1A1A2E;
+  --color-ink-soft: #6B7280;
+  --color-blue-brand: #5B8CF5;
+  --color-blue-light: #EEF2FF;
+  --color-yellow-brand: #F5A623;
+  --color-green-brand: #22C55E;
+  --color-green-light: #DCFCE7;
+  --color-red-brand: #EF4444;
+  --color-red-light: #FEE2E2;
+  
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+}
+
+:root {
+  --bg: #F5F5F0;
+  --surface: #FFFFFF;
+  --ink: #1A1A2E;
+  --ink-soft: #6B7280;
+  --blue: #5B8CF5;
+  --blue-light: #EEF2FF;
+  --yellow: #F5A623;
+  --green: #22C55E;
+  --green-light: #DCFCE7;
+  --red: #EF4444;
+  --red-light: #FEE2E2;
+  --border: 1.5px solid #E5E7EB;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
